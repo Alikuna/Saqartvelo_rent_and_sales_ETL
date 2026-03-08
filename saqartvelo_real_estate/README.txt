@@ -25,8 +25,4 @@ Statsmodels
 SQLite
 
 
-Important Note
-This project is for educational purposes only please ensure compliance with the website terms of service and avoid excessive server requests
 
-
-Would you like me to help you create a requirements txt file for this repository
