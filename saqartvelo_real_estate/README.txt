@@ -24,12 +24,9 @@ Matplotlib and Seaborn
 Statsmodels
 SQLite
 
-Quick Start
-1 Install dependencies using pip install pandas selenium beautifulsoup4 webdriver-manager seaborn statsmodels
-2 Run the scraper with python parsing_request py
-3 Open the jupyter notebook to explore the analytics and price trends
 
 Important Note
 This project is for educational purposes only please ensure compliance with the website terms of service and avoid excessive server requests
+
 
 Would you like me to help you create a requirements txt file for this repository
